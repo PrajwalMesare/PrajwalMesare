@@ -34,7 +34,7 @@ Hi, I'm **Prajwal Mesare**.I build systems that sit between data and decisions, 
 
 
 - Currently building : **[CHURN COMMANDER](https://github.com/PrajwalMesare/Churn-Commander-)** 
-- Portfolio: **Portfolio****(https://portfolio-pi-five-55.vercel.app)**
+- Portfolio: **[Portfolio](https://portfolio-pi-five-55.vercel.app)**
 - Learning : **Machine Learning**
 - Fun fact: **I started coding seriously because I wanted to build things I wished existed.**
 
